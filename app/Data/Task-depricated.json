@@ -1,0 +1,60 @@
+{
+    "task": [
+        {
+            "name": "No Alcohol",
+            "target": "365"
+        },
+        {
+            "name": "No Smoking",
+            "target": "365"
+        },
+        {
+            "name": "Do self Study",
+            "target": "320"
+        },
+        {
+            "name": "Part time Job",
+            "target": "150"
+        },
+        {
+            "name": "Exercise",
+            "target": "365"
+        },
+        {
+            "name": "Sleep Early",
+            "target": "365"
+        },
+        {
+            "name": "Meditation",
+            "target": "250"
+        },
+        {
+            "name": "Healthy Diet",
+            "target": "365"
+        },
+        {
+            "name": "Learn Something New",
+            "target": "300"
+        },
+        {
+            "name": "Hydration",
+            "target": "350"
+        },
+        {
+            "name": "Cardio Training",
+            "target": "200"
+        },
+        {
+            "name": "Strength Training",
+            "target": "200"
+        },
+        {
+            "name": "Work-Life Balance",
+            "target": "150"
+        },
+        {
+            "name": "Family Time",
+            "target": "200"
+        }
+    ]
+}

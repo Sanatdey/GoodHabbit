@@ -1,0 +1,378 @@
+{
+    "plan": [
+        {
+            "id": 1,
+            "des1": "Easy",
+            "val1": "Student Plan - Easy",
+            "des2": "No of Challenge",
+            "val2": "7",
+            "task":[
+                {
+                    "name" : "No Alcohol",
+                    "target" : "365"
+                },
+                {
+                    "name": "No Smoking",
+                    "target" : "365"
+                },
+                {
+                    "name": "Do self Study",
+                    "target": "320"
+                },
+                {
+                    "name": "Exercise",
+                    "target": "200"
+                },
+                {
+                    "name": "Sleep Early",
+                    "target": "300"
+                },
+                {
+                    "name": "Meditation",
+                    "target": "150"
+                },
+                {
+                    "name": "Healthy Diet",
+                    "target": "250"
+                },
+                {
+                    "name": "Learn Something New",
+                    "target": "180"
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "des1": "Starter",
+            "val1": "Student Plan - Moderate",
+            "des2": "No of Challenge",
+            "val2": "8",
+            "task":[
+                {
+                    "name" : "No Alcohol",
+                    "target" : "365"
+                },
+                {
+                    "name": "No Smoking",
+                    "target" : "365"
+                },
+                {
+                    "name": "Do self Study",
+                    "target": "350"
+                },
+                {
+                    "name": "Exercise",
+                    "target": "200"
+                },
+                {
+                    "name": "Sleep Early",
+                    "target": "300"
+                },
+                {
+                    "name": "Meditation",
+                    "target": "150"
+                },
+                {
+                    "name": "Healthy Diet",
+                    "target": "250"
+                },
+                {
+                    "name": "Learn Something New",
+                    "target": "250"
+                }
+            ]   
+        },
+        {
+            "id": 3,
+            "des1": "Active",
+            "val1": "Student Plan - Hard",
+            "des2": "No of Challenge",
+            "val2": "9",
+            "task":[
+                {
+                    "name" : "No Alcohol",
+                    "target" : "365"
+                },
+                {
+                    "name": "No Smoking",
+                    "target" : "365"
+                },
+                {
+                    "name": "Do self Study",
+                    "target": "365"
+                },
+                {
+                    "name": "Exercise",
+                    "target": "300"
+                },
+                {
+                    "name": "Sleep Early",
+                    "target": "350"
+                },
+                {
+                    "name": "Meditation",
+                    "target": "200"
+                },
+                {
+                    "name": "Healthy Diet",
+                    "target": "300"
+                },
+                {
+                    "name": "Learn Something New",
+                    "target": "300"
+                },
+                {
+                    "name": "Part time Job",
+                    "target": "150"
+                }
+            ]
+        },
+        {
+            "id": 4,
+            "des1": "Prefessional",
+            "val1": "Wokring Mode - Leader",
+            "des2": "No of Challenge",
+            "val2": "9",
+            "task":[
+                {
+                    "name" : "No Alcohol",
+                    "target" : "350"
+                },
+                {
+                    "name": "No Smoking",
+                    "target" : "300"
+                },
+                {
+                    "name": "Exercise",
+                    "target": "300"
+                },
+                {
+                    "name": "Sleep Early",
+                    "target": "350"
+                },
+                {
+                    "name": "Meditation",
+                    "target": "200"
+                },
+                {
+                    "name": "Healthy Diet",
+                    "target": "300"
+                },
+                {
+                    "name": "Learn Something New",
+                    "target": "300"
+                },
+                {
+                    "name": "Work-Life Balance",
+                    "target": "150"
+                }
+            ]
+        },
+         {
+            "id": 5,
+            "des1": "Easy",
+            "val1": "Wokring Mode - Chill",
+            "des2": "No of Challenge",
+            "val2": "4",
+            "task":[
+                {
+                    "name" : "No Alcohol",
+                    "target" : "200"
+                },
+                {
+                    "name": "No Smoking",
+                    "target" : "200"
+                },
+                {
+                    "name": "Sleep Early",
+                    "target": "200"
+                },
+                {
+                    "name": "Healthy Diet",
+                    "target": "200"
+                }
+            ]
+        },
+        {
+            "id": 6,
+            "des1": "Active",
+            "val1": "Wokring Mode - WorkoHolic",
+            "des2": "No of Challenge",
+            "val2": "6",
+            "task":[
+                {
+                    "name" : "No Alcohol",
+                    "target" : "300"
+                },
+                {
+                    "name": "No Smoking",
+                    "target" : "300"
+                },
+                {
+                    "name": "Exercise",
+                    "target": "250"
+                },
+                {
+                    "name": "Sleep Early",
+                    "target": "300"
+                },
+                {
+                    "name": "Healthy Diet",
+                    "target": "250"
+                },
+                {
+                    "name": "Work-Life Balance",
+                    "target": "200"
+                }
+            ]
+        },
+        {
+            "id": 7,
+            "des1": "Active",
+            "val1": "Athelete Plan - Active",
+            "des2": "No of Challenge",
+            "val2": "8",
+            "task":[
+                {
+                    "name" : "No Alcohol",
+                    "target" : "365"
+                },
+                {
+                    "name": "No Smoking",
+                    "target" : "365"
+                },
+                {
+                    "name": "Exercise",
+                    "target": "365"
+                },
+                {
+                    "name": "Sleep Early",
+                    "target": "350"
+                },
+                {
+                    "name": "Meditation",
+                    "target": "200"
+                },
+                {
+                    "name": "Healthy Diet",
+                    "target": "350"
+                },
+                {
+                    "name": "Learn Something New",
+                    "target": "250"
+                },
+                {
+                    "name": "Hydration",
+                    "target": "300"
+                }
+            ]
+        },
+        {
+            "id": 8,
+            "des1": "Prefessional",
+            "val1": "Athelete Plan - Popular",
+            "des2": "No of Challenge",
+            "val2": "10",
+            "task":[
+                {
+                    "name" : "No Alcohol",
+                    "target" : "365"
+                },
+                {
+                    "name": "No Smoking",
+                    "target" : "365"
+                },
+                {
+                    "name": "Exercise",
+                    "target": "365"
+                },
+                {
+                    "name": "Sleep Early",
+                    "target": "365"
+                },
+                {
+                    "name": "Meditation",
+                    "target": "250"
+                },
+                {
+                    "name": "Healthy Diet",
+                    "target": "365"
+                },
+                {
+                    "name": "Learn Something New",
+                    "target": "300"
+                },
+                {
+                    "name": "Hydration",
+                    "target": "350"
+                },
+                {
+                    "name": "Cardio Training",
+                    "target": "200"
+                },
+                {
+                    "name": "Strength Training",
+                    "target": "200"
+                }
+            ]
+        },
+        {
+            "id": 9,
+            "des1": "Chill",
+            "val1": "House-Wife Plan",
+            "des2": "No of Challenge",
+            "val2": "5",
+            "task":[
+                {
+                    "name" : "No Alcohol",
+                    "target" : "300"
+                },
+                {
+                    "name": "No Smoking",
+                    "target" : "300"
+                },
+                {
+                    "name": "Sleep Early",
+                    "target": "300"
+                },
+                {
+                    "name": "Healthy Diet",
+                    "target": "300"
+                },
+                {
+                    "name": "Family Time",
+                    "target": "200"
+                }
+            ]
+        },
+        {
+            "id": 10,
+            "des1": "Chill",
+            "val1": "Senior Citizen Plan",
+            "des2": "No of Challenge",
+            "val2": "5",
+            "task":[
+                {
+                    "name" : "No Alcohol",
+                    "target" : "300"
+                },
+                {
+                    "name": "No Smoking",
+                    "target" : "300"
+                },
+                {
+                    "name": "Sleep Early",
+                    "target": "300"
+                },
+                {
+                    "name": "Healthy Diet",
+                    "target": "300"
+                },
+                {
+                    "name": "Family Time",
+                    "target": "200"
+                }
+            ]
+        }
+    ]
+}

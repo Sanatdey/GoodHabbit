@@ -1,0 +1,32 @@
+{
+    "dashboard": {
+        "title": "Dashboard",
+        "welcomeMessage": "Welcome to your dashboard",
+        "stats": [
+            {
+                "des1": "Total Revenue",
+                "val1": "$48,291",
+                "des2": "vs last month",
+                "val2": "12%"
+            },
+            {
+                "des1": "New Users",
+                "val1": "1,245",
+                "des2": "vs last month",
+                "val2": "8%"
+            },
+            {
+                "des1": "Active Subscriptions",
+                "val1": "3,567",
+                "des2": "vs last month",
+                "val2": "5%"
+            },
+            {
+                "des1": "Churn Rate",
+                "val1": "2.3%",
+                "des2": "vs last month",
+                "val2": "-1.2%"
+            }
+        ]
+    }
+}
